@@ -1,4 +1,4 @@
-import { motion, useMotionValue, useTransform, animate } from 'framer-motion'
+import { motion, useMotionValue, useMotionValueEvent, animate } from 'framer-motion'
 import { ArrowRight, Clock, Hourglass, Rocket, Sparkles, Star, Zap } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useLocation } from 'react-router-dom'
@@ -17,10 +17,11 @@ export function ComingSoon({ title, subtitle }: ComingSoonProps) {
   const location = useLocation()
   const [email, setEmail] = useState('')
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [rounded, setRounded] = useState(0)
 
   // Animated counter
   const count = useMotionValue(0)
-  const rounded = useTransform(count, (latest) => Math.round(latest))
+  useMotionValueEvent(count, 'change', (latest) => setRounded(Math.round(latest)))
 
   useEffect(() => {
     const animation = animate(count, 100, {
