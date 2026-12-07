@@ -21,28 +21,28 @@ export function Media() {
       title: 'Viral Threads',
       description: 'Curated collection of our most engaging and impactful social media threads.',
       stats: '2.5M+ Views',
-      color: 'bg-gray-100'
+      color: 'bg-zinc-100 dark:bg-zinc-800'
     },
     {
       icon: Image,
       title: 'Meme Library',
       description: 'Premium memes and visual content that drives engagement and brand awareness.',
       stats: '500+ Assets',
-      color: 'bg-gray-100'
+      color: 'bg-zinc-100 dark:bg-zinc-800'
     },
     {
       icon: Play,
       title: 'Highlight Reels',
       description: 'Professional video content showcasing successful campaigns and events.',
       stats: '50+ Videos',
-      color: 'bg-gray-100'
+      color: 'bg-zinc-100 dark:bg-zinc-800'
     },
     {
       icon: Download,
       title: 'Brand Assets',
       description: 'High-quality logos, graphics, and branded content for partners.',
       stats: '200+ Assets',
-      color: 'bg-gray-100'
+      color: 'bg-zinc-100 dark:bg-zinc-800'
     }
   ]
 
@@ -81,10 +81,10 @@ export function Media() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight gradient-text mb-6">
+            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight text-orange-600 dark:text-orange-400 mb-6">
               Content & Media Archive
             </h1>
-            <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+            <p className="text-xl md:text-2xl text-zinc-600 dark:text-zinc-300 max-w-3xl mx-auto leading-relaxed mb-8">
               Discover our curated collection of threads, memes, highlight reels, and premium content that drives engagement.
             </p>
             
@@ -134,10 +134,10 @@ export function Media() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Content Categories
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300 max-w-3xl mx-auto">
               Explore different types of content available in our comprehensive media archive.
             </p>
           </motion.div>
@@ -154,13 +154,13 @@ export function Media() {
                 data-cursor="pointer"
               >
                 <div className="mb-4 flex justify-center">
-                  <div className={`w-16 h-16 ${type.color} rounded-xl flex items-center justify-center group-hover:bg-gray-900 transition-colors duration-300`}>
-                    <type.icon className="size-8 text-gray-600 group-hover:text-white transition-colors duration-300" />
+                  <div className={`w-16 h-16 ${type.color} rounded-xl flex items-center justify-center group-hover:bg-orange-500 transition-colors duration-300`}>
+                    <type.icon className="size-8 text-zinc-600 dark:text-zinc-300 group-hover:text-white transition-colors duration-300" />
                   </div>
                 </div>
-                <h3 className="font-display text-xl font-bold text-gray-900 mb-2">{type.title}</h3>
-                <p className="text-gray-600 text-sm mb-4">{type.description}</p>
-                <div className="text-xs font-semibold text-gray-500 uppercase tracking-wider">
+                <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{type.title}</h3>
+                <p className="text-zinc-600 dark:text-zinc-300 text-sm mb-4">{type.description}</p>
+                <div className="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider">
                   {type.stats}
                 </div>
               </motion.div>
@@ -170,7 +170,7 @@ export function Media() {
       </section>
 
       {/* Featured Content */}
-      <section className="py-20 px-4 bg-gray-50">
+      <section className="py-20 px-4 bg-zinc-100 dark:bg-zinc-900">
         <div className="container max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -179,10 +179,10 @@ export function Media() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Featured Content
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300">
               Check out our most popular and impactful content pieces.
             </p>
           </motion.div>
@@ -198,18 +198,18 @@ export function Media() {
                 className="modern-card overflow-hidden group interactive-element"
                 data-cursor="pointer"
               >
-                <div className="h-48 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center group-hover:from-gray-200 group-hover:to-gray-300 transition-all duration-300">
-                  <div className="text-6xl text-gray-400">
+                <div className="h-48 bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-700 flex items-center justify-center group-hover:from-zinc-200 group-hover:to-zinc-300 dark:group-hover:from-zinc-700 dark:group-hover:to-zinc-600 transition-all duration-300">
+                  <div className="text-6xl text-zinc-400 dark:text-zinc-500">
                     {content.type === 'Video' ? '🎥' : content.type === 'Article' ? '📄' : '📊'}
                   </div>
                 </div>
                 <div className="p-6">
-                  <div className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">
+                  <div className="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider mb-2">
                     {content.type} • {content.date}
                   </div>
-                  <h3 className="font-display text-xl font-bold text-gray-900 mb-2">{content.title}</h3>
-                  <p className="text-gray-600 text-sm mb-4">{content.description}</p>
-                  <div className="flex items-center gap-4 text-sm text-gray-500">
+                  <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{content.title}</h3>
+                  <p className="text-zinc-600 dark:text-zinc-300 text-sm mb-4">{content.description}</p>
+                  <div className="flex items-center gap-4 text-sm text-zinc-500 dark:text-zinc-400">
                     <div className="flex items-center gap-1">
                       <Eye className="size-4" />
                       {content.engagement}
@@ -237,10 +237,10 @@ export function Media() {
             className="modern-card p-12 text-center"
           >
             <div className="text-6xl mb-6">📋</div>
-            <h2 className="font-display text-3xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-3xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Content Usage Guidelines
             </h2>
-            <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300 mb-8 max-w-2xl mx-auto">
               Our media archive is available for partners and community members. Please review our usage guidelines and licensing terms.
             </p>
             
@@ -258,10 +258,10 @@ export function Media() {
                   title: 'Quality Standards',
                   description: 'Maintain brand integrity in all usage'
                 }
-              ].map((guideline, index) => (
+              ].map((guideline) => (
                 <div key={guideline.title} className="text-center">
-                  <h4 className="font-bold text-gray-900 mb-2">{guideline.title}</h4>
-                  <p className="text-sm text-gray-600">{guideline.description}</p>
+                  <h4 className="font-bold text-zinc-900 dark:text-zinc-100 mb-2">{guideline.title}</h4>
+                  <p className="text-sm text-zinc-600 dark:text-zinc-300">{guideline.description}</p>
                 </div>
               ))}
             </div>

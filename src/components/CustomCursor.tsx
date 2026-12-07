@@ -83,7 +83,7 @@ export function CustomCursor() {
           top: cursorYSpring,
         }}
       >
-        <div className="absolute inset-0 rounded-full bg-gradient-to-r from-indigo-500/30 via-purple-500/20 to-pink-500/30 blur-lg animate-pulse" />
+        <div className="absolute inset-0 rounded-full bg-gradient-to-r from-orange-500/30 via-amber-500/20 to-orange-300/30 blur-lg animate-pulse" />
       </motion.div>
 
       {/* Main cursor circle */}
@@ -97,8 +97,8 @@ export function CustomCursor() {
         animate={isClicking ? 'click' : cursorVariant}
         transition={{ type: 'spring', stiffness: 400, damping: 25 }}
       >
-        <div className="absolute inset-0 rounded-full border-2 border-transparent bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 bg-clip-border shadow-lg shadow-indigo-500/50" />
-        <div className="absolute inset-1 rounded-full bg-gradient-to-br from-indigo-400 via-purple-400 to-pink-400 opacity-60" />
+        <div className="absolute inset-0 rounded-full border-2 border-transparent bg-gradient-to-br from-orange-500 via-amber-500 to-orange-300 bg-clip-border shadow-lg shadow-orange-500/50" />
+        <div className="absolute inset-1 rounded-full bg-gradient-to-br from-orange-400 via-amber-400 to-orange-200 opacity-60" />
       </motion.div>
 
       {/* Inner dot */}

@@ -54,7 +54,17 @@ function socialCards(): SocialCard[] {
       handle: s.facebookHandle,
       href: s.facebook,
       Icon: Facebook,
-      color: 'hover:bg-[#1877F2] hover:text-white hover:border-[#1877F2]',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
+    })
+  }
+  if (s.xBackup && s.xBackupHandle) {
+    cards.push({
+      key: 'x-backup',
+      label: 'X (backup)',
+      handle: s.xBackupHandle,
+      href: s.xBackup,
+      Icon: XIcon,
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   if (s.whatsapp && s.whatsappHandle) {
@@ -64,7 +74,7 @@ function socialCards(): SocialCard[] {
       handle: s.whatsappHandle,
       href: s.whatsapp,
       Icon: MessageCircle,
-      color: 'hover:bg-[#25D366] hover:text-white hover:border-[#25D366]',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   if (s.x && s.xHandle) {
@@ -74,7 +84,7 @@ function socialCards(): SocialCard[] {
       handle: s.xHandle,
       href: s.x,
       Icon: XIcon,
-      color: 'hover:bg-zinc-900 hover:text-white hover:border-zinc-900',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   if (s.instagram && s.instagramHandle) {
@@ -84,7 +94,7 @@ function socialCards(): SocialCard[] {
       handle: s.instagramHandle,
       href: s.instagram,
       Icon: Instagram,
-      color: 'hover:bg-gradient-to-br hover:from-purple-600 hover:via-pink-500 hover:to-amber-500 hover:text-white hover:border-transparent',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   if (s.tiktok && s.tiktokHandle) {
@@ -94,7 +104,7 @@ function socialCards(): SocialCard[] {
       handle: s.tiktokHandle,
       href: s.tiktok,
       Icon: Music2,
-      color: 'hover:bg-zinc-900 hover:text-white hover:border-zinc-900',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   if (s.youtube && s.youtubeHandle) {
@@ -104,7 +114,7 @@ function socialCards(): SocialCard[] {
       handle: s.youtubeHandle,
       href: s.youtube,
       Icon: Youtube,
-      color: 'hover:bg-red-600 hover:text-white hover:border-red-600',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   if (s.linkedin && s.linkedinHandle) {
@@ -114,7 +124,7 @@ function socialCards(): SocialCard[] {
       handle: s.linkedinHandle,
       href: s.linkedin,
       Icon: Linkedin,
-      color: 'hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2]',
+      color: 'hover:bg-orange-700 hover:text-white hover:border-orange-700',
     })
   }
   return cards
@@ -123,7 +133,7 @@ function socialCards(): SocialCard[] {
 export function Connect() {
   useDocumentHead({
     title: 'Connect',
-    description: `Connect with B.O.D Republic. Email, phone, and social links: X, Instagram, TikTok, YouTube, Facebook, WhatsApp. ${site.tagline}`,
+    description: `Connect with B.O.D Republic. Follow Ayo Abdulrazak Yunusa Makinde on X as ${site.social.xHandle}, on backup X as ${site.social.xBackupHandle}, and on TikTok as ${site.social.tiktokHandle}.`,
     path: '/connect',
   })
 
@@ -138,10 +148,10 @@ export function Connect() {
           transition={{ duration: 0.5 }}
           className="mx-auto max-w-3xl text-center"
         >
-          <h1 className="font-display text-3xl font-extrabold tracking-tight text-zinc-900 sm:text-4xl md:text-5xl">
+          <h1 className="font-display text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-zinc-100 sm:text-4xl md:text-5xl">
             Connect with the Republic
           </h1>
-          <p className="mt-3 text-zinc-600 sm:text-lg">
+          <p className="mt-3 text-zinc-600 dark:text-zinc-300 sm:text-lg">
             Follow on socials, drop an email, or say hi. We’re where the energy is.
           </p>
         </motion.div>
@@ -158,17 +168,17 @@ export function Connect() {
             className="surface-hover group flex min-h-[120px] flex-col justify-between p-5 no-underline sm:p-6"
           >
             <div className="flex items-center gap-3">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-brand-100 text-brand-600 transition-colors group-hover:bg-brand-500 group-hover:text-white">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-orange-100 text-orange-800 transition-colors group-hover:bg-orange-700 group-hover:text-white dark:bg-orange-950 dark:text-orange-300">
                 <Mail className="size-6" aria-hidden />
               </span>
               <div className="min-w-0">
-                <div className="font-display font-semibold text-zinc-900">Email</div>
-                <div className="truncate text-sm text-zinc-600 group-hover:text-zinc-900">
+                <div className="font-display font-semibold text-zinc-900 dark:text-zinc-100">Email</div>
+                <div className="truncate text-sm text-zinc-600 group-hover:text-zinc-900 dark:text-zinc-300 dark:group-hover:text-white">
                   {site.email || '—'}
                 </div>
               </div>
             </div>
-            <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-brand-600">
+            <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-orange-800 dark:text-orange-300">
               Send a message <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
             </span>
           </motion.a>
@@ -180,15 +190,15 @@ export function Connect() {
               className="surface-hover group flex min-h-[120px] flex-col justify-between p-5 no-underline sm:p-6"
             >
               <div className="flex items-center gap-3">
-                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-500 group-hover:text-white">
+                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-orange-100 text-orange-800 transition-colors group-hover:bg-orange-700 group-hover:text-white dark:bg-orange-950 dark:text-orange-300">
                   <Phone className="size-6" aria-hidden />
                 </span>
                 <div className="min-w-0">
-                  <div className="font-display font-semibold text-zinc-900">Phone</div>
-                  <div className="truncate text-sm text-zinc-600 group-hover:text-zinc-900">{site.phone}</div>
+                  <div className="font-display font-semibold text-zinc-900 dark:text-zinc-100">Phone</div>
+                  <div className="truncate text-sm text-zinc-600 group-hover:text-zinc-900 dark:text-zinc-300 dark:group-hover:text-white">{site.phone}</div>
                 </div>
               </div>
-              <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-600">
+              <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-orange-800 dark:text-orange-300">
                 Call or text <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
               </span>
             </motion.a>
@@ -202,8 +212,8 @@ export function Connect() {
                   <Phone className="size-6" aria-hidden />
                 </span>
                 <div className="min-w-0">
-                  <div className="font-display font-semibold text-zinc-900">Phone</div>
-                  <div className="text-sm text-zinc-500">Coming soon</div>
+                  <div className="font-display font-semibold text-zinc-900 dark:text-zinc-100">Phone</div>
+                  <div className="text-sm text-zinc-500 dark:text-zinc-400">Coming soon</div>
                 </div>
               </div>
             </motion.div>
@@ -219,15 +229,15 @@ export function Connect() {
               className={`surface-hover group flex min-h-[120px] flex-col justify-between border p-5 no-underline transition-colors sm:p-6 ${card.color}`}
             >
               <div className="flex items-center gap-3">
-                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-zinc-100 text-zinc-600 transition-colors group-hover:bg-white/20 group-hover:text-white">
+                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-zinc-100 text-zinc-600 transition-colors group-hover:bg-white/20 group-hover:text-white dark:bg-zinc-800 dark:text-zinc-300">
                   <card.Icon className="size-6" aria-hidden />
                 </span>
                 <div className="min-w-0">
-                  <div className="font-display font-semibold text-zinc-900 group-hover:text-white">{card.label}</div>
-                  <div className="truncate text-sm text-zinc-600 group-hover:text-white/90">{card.handle}</div>
+                  <div className="font-display font-semibold text-zinc-900 group-hover:text-white dark:text-zinc-100">{card.label}</div>
+                  <div className="truncate text-sm text-zinc-600 group-hover:text-white/90 dark:text-zinc-300">{card.handle}</div>
                 </div>
               </div>
-              <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-brand-600 group-hover:text-white">
+              <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-orange-800 group-hover:text-white dark:text-orange-300">
                 Follow <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden />
               </span>
             </motion.a>
@@ -238,9 +248,9 @@ export function Connect() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.4 }}
-          className="mt-10 text-center text-sm text-zinc-500"
+          className="mt-10 text-center text-sm text-zinc-500 dark:text-zinc-400"
         >
-          For partnerships &amp; advertising: <a href={`mailto:${site.partnershipsEmail}`} className="font-medium text-brand-600 hover:underline">{site.partnershipsEmail}</a>
+          For partnerships &amp; advertising: <a href={`mailto:${site.partnershipsEmail}`} className="font-medium text-orange-800 hover:underline dark:text-orange-300">{site.partnershipsEmail}</a>
         </motion.p>
       </section>
     </div>

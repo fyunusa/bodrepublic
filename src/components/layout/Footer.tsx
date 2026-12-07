@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { Mail, Linkedin, Twitter } from 'lucide-react'
+import { Mail, Music2, Twitter } from 'lucide-react'
 
 import { site } from '../../config/site'
 
@@ -30,7 +30,7 @@ export function Footer() {
               {site.name}
             </h3>
             <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed max-w-sm">
-              The next generation of advertising and community engagement. Building authentic connections between brands and audiences.
+              The home of Ayo Abdulrazak Yunusa Makinde, known as B.O.D. Nigerian creator sharing humour, motivation, and everyday stories.
             </p>
           </div>
 
@@ -72,24 +72,24 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://twitter.com"
+                  href={site.social.x}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors no-underline flex items-center gap-2"
                 >
                   <Twitter className="size-4" />
-                  Twitter
+                  X · {site.social.xHandle}
                 </a>
               </li>
               <li>
                 <a
-                  href="https://linkedin.com"
+                  href={site.social.tiktok}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors no-underline flex items-center gap-2"
                 >
-                  <Linkedin className="size-4" />
-                  LinkedIn
+                  <Music2 className="size-4" />
+                  TikTok · {site.social.tiktokHandle}
                 </a>
               </li>
             </ul>

@@ -1,203 +1,131 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Users, Target, Award, Globe2 } from 'lucide-react'
+import { ArrowUpRight, GraduationCap, MapPin } from 'lucide-react'
 import { useLocation } from 'react-router-dom'
 
-import { Button } from '../components/ui/Button'
-import { site, mailto } from '../config/site'
+import { site } from '../config/site'
 import { useDocumentHead } from '../lib/useDocumentHead'
 
 export function About() {
   const location = useLocation()
 
   useDocumentHead({
-    title: 'About B.O.D Republic',
-    description: 'Learn about B.O.D Republic - the story, mission, and our vision for building the future of digital community and advertising.',
+    title: `${site.owner.name} Biography, Education & Career`,
+    description: `Learn about ${site.owner.name} (B.O.D): early life in Ogun State, Physics Education at Aliko Dangote University of Science and Technology, creator career, and official social accounts.`,
     path: location.pathname,
+    image: '/bod2.jpeg',
   })
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="hero-gradient py-20 px-4">
-        <div className="container max-w-4xl">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
+      <section className="relative overflow-hidden bg-zinc-950 px-4 py-16 text-white sm:py-24">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_15%_50%,rgba(249,115,22,0.18),transparent_55%)]" />
+        <div className="container relative max-w-5xl">
+          <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="text-sm font-bold uppercase tracking-[0.2em] text-orange-400">
+            The person behind B.O.D Republic
+          </motion.p>
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="text-center"
+            transition={{ duration: 0.6 }}
+            className="mt-4 max-w-4xl font-display text-4xl font-black leading-tight tracking-tight sm:text-6xl"
           >
-            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight gradient-text mb-6">
-              About B.O.D Republic
-            </h1>
-            <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Building the future of digital community through innovative advertising, authentic content, and meaningful connections.
-            </p>
-          </motion.div>
+            {site.owner.name}
+            <span className="mt-2 block text-orange-500">The story of B.O.D</span>
+          </motion.h1>
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
+            Nigerian digital content creator and social media personality known for humorous memes, motivational messages, and relatable personal content.
+          </p>
         </div>
       </section>
 
-      {/* Story Section */}
-      <section className="py-20 px-4">
-        <div className="container max-w-6xl">
-          <div className="grid md:grid-cols-2 gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-            >
-              <h2 className="font-display text-4xl font-bold text-gray-900 mb-6">
-                Our Story
-              </h2>
-              <div className="space-y-4 text-gray-600">
-                <p>
-                  B.O.D Republic was born from a vision to transform how brands connect with audiences in the digital age. We recognized the need for authentic, engaging advertising that respects both creators and consumers.
-                </p>
-                <p>
-                  Founded by industry veterans who understood the gaps in traditional advertising, we set out to build a platform that prioritizes quality content, genuine community engagement, and measurable results.
-                </p>
-                <p>
-                  Today, we're proud to be at the forefront of innovative digital marketing, helping brands tell their stories in ways that truly resonate with their target audiences.
-                </p>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="relative"
-            >
-              <div className="modern-card p-8 text-center">
-                <div className="text-6xl mb-4">🏛️</div>
-                <h3 className="font-bold text-xl text-gray-800 mb-2">Est. 2024</h3>
-                <p className="text-gray-600">Building tomorrow's advertising landscape</p>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      {/* Mission & Values */}
-      <section className="py-20 px-4 bg-gray-50">
-        <div className="container max-w-6xl">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-            className="text-center mb-16"
-          >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
-              Our Mission & Values
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We're committed to revolutionizing digital advertising through innovation, authenticity, and results.
+      <section className="container grid max-w-6xl gap-12 py-16 sm:py-24 md:grid-cols-[1fr_0.8fr] md:items-start">
+        <article className="space-y-12">
+          <section>
+            <h2 className="font-display text-3xl font-bold text-zinc-950 dark:text-white">Early life and background</h2>
+            <p className="mt-4 leading-8 text-zinc-600 dark:text-zinc-300">
+              Ayo Abdulrazak Yunusa Makinde was born on April 3, 1998, in Ogun State, Nigeria, where his family roots are. Online, he is widely recognized by his name B.O.D. His public identity brings together humour, motivation, entertainment, and personal expression.
             </p>
-          </motion.div>
+            <p className="mt-4 leading-8 text-zinc-600 dark:text-zinc-300">
+              Through videos, memes, and everyday observations, he shares content intended to entertain, encourage, and connect with his audience.
+            </p>
+          </section>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              {
-                icon: Target,
-                title: 'Purpose-Driven',
-                description: 'Every campaign serves a meaningful purpose and creates genuine value for audiences.'
-              },
-              {
-                icon: Users,
-                title: 'Community-First',
-                description: 'We build authentic communities where brands and audiences connect naturally.'
-              },
-              {
-                icon: Award,
-                title: 'Excellence',
-                description: 'We deliver exceptional results through innovation and attention to detail.'
-              },
-              {
-                icon: Globe2,
-                title: 'Global Impact',
-                description: 'Our platform connects brands with audiences across cultures and borders.'
-              }
-            ].map((value, index) => (
-              <motion.div
-                key={value.title}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className="modern-card p-6 text-center group interactive-element"
-                data-cursor="pointer"
-              >
-                <div className="mb-4 flex justify-center">
-                  <div className="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-gray-900 transition-colors duration-300">
-                    <value.icon className="size-8 text-gray-600 group-hover:text-white transition-colors duration-300" />
-                  </div>
+          <section>
+            <h2 className="font-display text-3xl font-bold text-zinc-950 dark:text-white">Education</h2>
+            <div className="mt-5 rounded-2xl border border-zinc-200 bg-zinc-50 p-6 dark:border-zinc-800 dark:bg-zinc-900">
+              <div className="flex items-start gap-4">
+                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-orange-100 text-orange-700 dark:bg-orange-950 dark:text-orange-300">
+                  <GraduationCap className="size-6" aria-hidden />
+                </span>
+                <div>
+                  <h3 className="font-display text-lg font-bold text-zinc-950 dark:text-white">{site.owner.university}</h3>
+                  <p className="mt-1 text-zinc-600 dark:text-zinc-300">{site.owner.qualification} · {site.owner.fieldOfStudy}</p>
+                  <p className="mt-2 inline-flex items-center gap-1 text-sm text-zinc-500 dark:text-zinc-400"><MapPin className="size-4" aria-hidden /> Wudil, Kano State, Nigeria</p>
                 </div>
-                <h3 className="font-display text-xl font-bold text-gray-900 mb-2">{value.title}</h3>
-                <p className="text-gray-600 text-sm">{value.description}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Team Section */}
-      <section className="py-20 px-4">
-        <div className="container max-w-4xl text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-6">
-              Built by Industry Leaders
-            </h2>
-            <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Our team combines decades of experience in advertising, technology, and community building to deliver exceptional results.
-            </p>
-            
-            <div className="modern-card p-12">
-              <div className="text-6xl mb-6">🚀</div>
-              <h3 className="font-display text-2xl font-bold text-gray-900 mb-4">
-                Ready to Transform Your Brand?
-              </h3>
-              <p className="text-gray-600 mb-8">
-                Join hundreds of forward-thinking brands that trust B.O.D Republic to tell their stories and drive real results.
-              </p>
-              
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button
-                  variant="primary"
-                  size="lg"
-                  className="interactive-element"
-                  data-cursor="pointer"
-                  onClick={() => {
-                    window.location.href = mailto({
-                      to: site.partnershipsEmail,
-                      subject: 'Partnership Inquiry - B.O.D Republic',
-                      body: 'Hi B.O.D Republic team,\n\nI\'m interested in learning more about partnership opportunities.\n\n[Please tell us about your brand and goals]\n\nLooking forward to connecting!'
-                    })
-                  }}
-                >
-                  Start Partnership
-                  <ArrowRight className="size-5 ml-2" />
-                </Button>
-                
-                <Button
-                  variant="outline"
-                  size="lg"
-                  className="interactive-element"
-                  data-cursor="pointer"
-                  onClick={() => window.open('/advertise', '_self')}
-                >
-                  Learn More
-                </Button>
               </div>
             </div>
-          </motion.div>
-        </div>
+            <p className="mt-4 leading-8 text-zinc-600 dark:text-zinc-300">
+              He earned a Bachelor of Science in Education (B.Sc.Ed) in Physics. His studies combined physics with educational training.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-display text-3xl font-bold text-zinc-950 dark:text-white">Career and content</h2>
+            <p className="mt-4 leading-8 text-zinc-600 dark:text-zinc-300">
+              B.O.D has built an online presence as a digital content creator and social media personality, particularly on X and TikTok. His work includes humorous memes and social commentary, motivational quotes, personal videos, and relatable observations about everyday life.
+            </p>
+            <p className="mt-4 leading-8 text-zinc-600 dark:text-zinc-300">
+              Across these platforms, he shares ideas, entertains his audience, and takes part in conversations with online communities.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-display text-3xl font-bold text-zinc-950 dark:text-white">Net worth estimate</h2>
+            <p className="mt-4 leading-8 text-zinc-600 dark:text-zinc-300">
+              Public estimates have placed B.O.D’s net worth at approximately {site.owner.netWorthEstimate}. This figure has not been independently verified, and a detailed public breakdown of assets, investments, or income sources is not available.
+            </p>
+          </section>
+        </article>
+
+        <aside className="space-y-6 md:sticky md:top-24">
+          <figure className="overflow-hidden rounded-3xl bg-zinc-100 dark:bg-zinc-900">
+            <img src="/bod2.jpeg" alt="B.O.D in a black-and-white varsity jacket" loading="lazy" className="aspect-[4/5] w-full object-cover object-center" />
+            <figcaption className="px-5 py-3 text-sm text-zinc-500 dark:text-zinc-400">Ayo Abdulrazak Yunusa Makinde, known as B.O.D</figcaption>
+          </figure>
+
+          <div className="rounded-2xl border border-zinc-200 p-6 dark:border-zinc-800">
+            <h2 className="font-display text-xl font-bold text-zinc-950 dark:text-white">Quick facts</h2>
+            <dl className="mt-4 divide-y divide-zinc-200 dark:divide-zinc-800">
+              {[
+                ['Also known as', site.owner.alias],
+                ['Born', 'April 3, 1998'],
+                ['From', 'Ogun State, Nigeria'],
+                ['Nationality', site.owner.nationality],
+                ['Profession', 'Digital content creator'],
+                ['Field of study', site.owner.fieldOfStudy],
+              ].map(([label, value]) => (
+                <div key={label} className="flex justify-between gap-4 py-3 text-sm">
+                  <dt className="text-zinc-500 dark:text-zinc-400">{label}</dt>
+                  <dd className="text-right font-medium text-zinc-900 dark:text-zinc-100">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <div className="rounded-2xl bg-zinc-950 p-6 text-white">
+            <h2 className="font-display text-xl font-bold">Follow B.O.D</h2>
+            <p className="mt-2 text-sm text-zinc-300">Official social accounts</p>
+            <a href={site.social.x} target="_blank" rel="noopener noreferrer" className="mt-5 flex items-center justify-between border-b border-white/15 py-3 text-sm text-white hover:text-orange-300">
+              X · {site.social.xHandle}<ArrowUpRight className="size-4" aria-hidden />
+            </a>
+            <a href={site.social.xBackup} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between border-b border-white/15 py-3 text-sm text-white hover:text-orange-300">
+              Backup X · {site.social.xBackupHandle}<ArrowUpRight className="size-4" aria-hidden />
+            </a>
+            <a href={site.social.tiktok} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between py-3 text-sm text-white hover:text-orange-300">
+              TikTok · {site.social.tiktokHandle}<ArrowUpRight className="size-4" aria-hidden />
+            </a>
+          </div>
+        </aside>
       </section>
     </div>
   )

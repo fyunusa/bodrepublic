@@ -89,10 +89,10 @@ export function Advertise() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight gradient-text mb-6">
+            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight text-orange-600 dark:text-orange-400 mb-6">
               Advertise with B.O.D Republic
             </h1>
-            <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+            <p className="text-xl md:text-2xl text-zinc-600 dark:text-zinc-300 max-w-3xl mx-auto leading-relaxed mb-8">
               Reach engaged professionals through authentic, community-driven advertising that delivers real results.
             </p>
             
@@ -133,7 +133,7 @@ export function Advertise() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 px-4 bg-gray-50">
+      <section className="py-16 px-4 bg-zinc-100 dark:bg-zinc-900">
         <div className="container max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -157,8 +157,8 @@ export function Advertise() {
                 className="text-center"
               >
                 <div className="modern-card p-6">
-                  <div className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">{stat.metric}</div>
-                  <div className="text-sm text-gray-600 uppercase tracking-wider">{stat.label}</div>
+                  <div className="text-3xl md:text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{stat.metric}</div>
+                  <div className="text-sm text-zinc-600 dark:text-zinc-300 uppercase tracking-wider">{stat.label}</div>
                 </div>
               </motion.div>
             ))}
@@ -176,10 +176,10 @@ export function Advertise() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Advertising Services
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300 max-w-3xl mx-auto">
               Choose from our comprehensive range of advertising solutions designed for maximum impact.
             </p>
           </motion.div>
@@ -196,23 +196,23 @@ export function Advertise() {
                 data-cursor="pointer"
               >
                 <div className="mb-6">
-                  <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center group-hover:bg-gray-900 transition-colors duration-300 mb-4">
-                    <service.icon className="size-6 text-gray-600 group-hover:text-white transition-colors duration-300" />
+                  <div className="w-12 h-12 bg-zinc-100 dark:bg-zinc-800 rounded-lg flex items-center justify-center group-hover:bg-orange-500 transition-colors duration-300 mb-4">
+                    <service.icon className="size-6 text-zinc-600 dark:text-zinc-300 group-hover:text-white transition-colors duration-300" />
                   </div>
-                  <h3 className="font-display text-xl font-bold text-gray-900 mb-2">{service.title}</h3>
-                  <p className="text-gray-600">{service.description}</p>
+                  <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{service.title}</h3>
+                  <p className="text-zinc-600 dark:text-zinc-300">{service.description}</p>
                 </div>
                 
                 <ul className="space-y-2 mb-6">
                   {service.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-center gap-2 text-sm text-gray-600">
-                      <CheckCircle className="size-4 text-gray-400" />
+                    <li key={idx} className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
+                      <CheckCircle className="size-4 text-orange-600 dark:text-orange-400" />
                       {feature}
                     </li>
                   ))}
                 </ul>
                 
-                <div className="text-xl font-bold text-gray-900">{service.price}</div>
+                <div className="text-xl font-bold text-zinc-900 dark:text-zinc-100">{service.price}</div>
               </motion.div>
             ))}
           </div>
@@ -220,7 +220,7 @@ export function Advertise() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 px-4 bg-gray-50">
+      <section className="py-20 px-4 bg-zinc-100 dark:bg-zinc-900">
         <div className="container max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -229,10 +229,10 @@ export function Advertise() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Why Partner with Us
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300">
               We deliver results that matter to your business goals.
             </p>
           </motion.div>
@@ -249,12 +249,12 @@ export function Advertise() {
                 data-cursor="pointer"
               >
                 <div className="mb-4 flex justify-center">
-                  <div className="w-16 h-16 bg-gray-100 rounded-xl flex items-center justify-center group-hover:bg-gray-900 transition-colors duration-300">
-                    <benefit.icon className="size-8 text-gray-600 group-hover:text-white transition-colors duration-300" />
+                  <div className="w-16 h-16 bg-zinc-100 dark:bg-zinc-800 rounded-xl flex items-center justify-center group-hover:bg-orange-500 transition-colors duration-300">
+                    <benefit.icon className="size-8 text-zinc-600 dark:text-zinc-300 group-hover:text-white transition-colors duration-300" />
                   </div>
                 </div>
-                <h3 className="font-display text-xl font-bold text-gray-900 mb-2">{benefit.title}</h3>
-                <p className="text-gray-600 text-sm">{benefit.description}</p>
+                <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{benefit.title}</h3>
+                <p className="text-zinc-600 dark:text-zinc-300 text-sm">{benefit.description}</p>
               </motion.div>
             ))}
           </div>
@@ -271,10 +271,10 @@ export function Advertise() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Success Stories
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300">
               Real results from real clients across different industries.
             </p>
           </motion.div>
@@ -290,14 +290,14 @@ export function Advertise() {
                 className="modern-card p-6 interactive-element"
                 data-cursor="pointer"
               >
-                <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-3">
+                <div className="text-sm font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider mb-3">
                   {study.client}
                 </div>
-                <h4 className="font-bold text-gray-900 mb-2">Challenge:</h4>
-                <p className="text-sm text-gray-600 mb-4">{study.challenge}</p>
-                <h4 className="font-bold text-gray-900 mb-2">Result:</h4>
-                <p className="text-sm text-gray-600 mb-4">{study.result}</p>
-                <div className="text-2xl font-bold text-gray-900">{study.metric}</div>
+                <h4 className="font-bold text-zinc-900 dark:text-zinc-100 mb-2">Challenge:</h4>
+                <p className="text-sm text-zinc-600 dark:text-zinc-300 mb-4">{study.challenge}</p>
+                <h4 className="font-bold text-zinc-900 dark:text-zinc-100 mb-2">Result:</h4>
+                <p className="text-sm text-zinc-600 dark:text-zinc-300 mb-4">{study.result}</p>
+                <div className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">{study.metric}</div>
               </motion.div>
             ))}
           </div>
@@ -305,7 +305,7 @@ export function Advertise() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-4 bg-gray-50">
+      <section className="py-20 px-4 bg-zinc-100 dark:bg-zinc-900">
         <div className="container max-w-4xl text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -315,10 +315,10 @@ export function Advertise() {
             className="modern-card p-12"
           >
             <div className="text-6xl mb-6">🚀</div>
-            <h2 className="font-display text-3xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-3xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Ready to Launch Your Campaign?
             </h2>
-            <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300 mb-8 max-w-2xl mx-auto">
               Let's discuss how B.O.D Republic can help you reach your advertising goals with our engaged community.
             </p>
             

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Users2, Trophy, Star, Zap, Gift, GamepadIcon } from 'lucide-react'
+import { ArrowRight, Users2, Trophy, Star, Gift, GamepadIcon } from 'lucide-react'
 import { useLocation } from 'react-router-dom'
 
 import { Button } from '../components/ui/Button'
@@ -60,10 +60,10 @@ export function Community() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight gradient-text mb-6">
+            <h1 className="font-display text-5xl md:text-7xl font-black leading-tight text-orange-600 dark:text-orange-400 mb-6">
               Community Hub
             </h1>
-            <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+            <p className="text-xl md:text-2xl text-zinc-600 dark:text-zinc-300 max-w-3xl mx-auto leading-relaxed mb-8">
               Join thousands of citizens building the future of digital advertising and community engagement.
             </p>
             
@@ -104,7 +104,7 @@ export function Community() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 px-4 bg-gray-50">
+      <section className="py-16 px-4 bg-zinc-100 dark:bg-zinc-900">
         <div className="container max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -123,8 +123,8 @@ export function Community() {
                 className="text-center"
               >
                 <div className="modern-card p-6">
-                  <div className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">{stat.number}</div>
-                  <div className="text-sm text-gray-600 uppercase tracking-wider">{stat.label}</div>
+                  <div className="text-3xl md:text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{stat.number}</div>
+                  <div className="text-sm text-zinc-600 dark:text-zinc-300 uppercase tracking-wider">{stat.label}</div>
                 </div>
               </motion.div>
             ))}
@@ -142,10 +142,10 @@ export function Community() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Citizen Benefits
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300 max-w-3xl mx-auto">
               Unlock exclusive features and opportunities when you become part of the B.O.D Republic community.
             </p>
           </motion.div>
@@ -162,19 +162,19 @@ export function Community() {
                 data-cursor="pointer"
               >
                 <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center group-hover:bg-gray-900 transition-colors duration-300">
-                    <feature.icon className="size-6 text-gray-600 group-hover:text-white transition-colors duration-300" />
+                  <div className="w-12 h-12 bg-zinc-100 dark:bg-zinc-800 rounded-lg flex items-center justify-center group-hover:bg-orange-500 transition-colors duration-300">
+                    <feature.icon className="size-6 text-zinc-600 dark:text-zinc-300 group-hover:text-white transition-colors duration-300" />
                   </div>
                   <div>
-                    <h3 className="font-display text-xl font-bold text-gray-900 mb-2">{feature.title}</h3>
-                    <p className="text-gray-600">{feature.description}</p>
+                    <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-2">{feature.title}</h3>
+                    <p className="text-zinc-600 dark:text-zinc-300">{feature.description}</p>
                   </div>
                 </div>
                 
                 <ul className="space-y-2">
                   {feature.benefits.map((benefit, idx) => (
-                    <li key={idx} className="flex items-center gap-2 text-sm text-gray-600">
-                      <Star className="size-4 text-gray-400" />
+                    <li key={idx} className="flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-300">
+                      <Star className="size-4 text-orange-500 dark:text-orange-400" />
                       {benefit}
                     </li>
                   ))}
@@ -186,7 +186,7 @@ export function Community() {
       </section>
 
       {/* How It Works */}
-      <section className="py-20 px-4 bg-gray-50">
+      <section className="py-20 px-4 bg-zinc-100 dark:bg-zinc-900">
         <div className="container max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -195,10 +195,10 @@ export function Community() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="font-display text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               How It Works
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300">
               Getting started in the B.O.D Republic community is simple and rewarding.
             </p>
           </motion.div>
@@ -230,9 +230,9 @@ export function Community() {
                 className="text-center"
               >
                 <div className="modern-card p-8">
-                  <div className="text-4xl font-bold text-gray-300 mb-4">{step.step}</div>
-                  <h3 className="font-display text-xl font-bold text-gray-900 mb-3">{step.title}</h3>
-                  <p className="text-gray-600">{step.description}</p>
+                  <div className="text-4xl font-bold text-orange-500/70 dark:text-orange-400 mb-4">{step.step}</div>
+                  <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-3">{step.title}</h3>
+                  <p className="text-zinc-600 dark:text-zinc-300">{step.description}</p>
                 </div>
               </motion.div>
             ))}
@@ -251,10 +251,10 @@ export function Community() {
             className="modern-card p-12"
           >
             <div className="text-6xl mb-6">🌟</div>
-            <h2 className="font-display text-3xl font-bold text-gray-900 mb-4">
+            <h2 className="font-display text-3xl font-bold text-zinc-900 dark:text-zinc-100 mb-4">
               Ready to Become a Citizen?
             </h2>
-            <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            <p className="text-xl text-zinc-600 dark:text-zinc-300 mb-8 max-w-2xl mx-auto">
               Join our growing community of innovators, creators, and industry leaders shaping the future of digital advertising.
             </p>
             
